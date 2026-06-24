@@ -1,0 +1,6 @@
+.env
+chroma_db/
+graph_built.flag
+venv/
+__pycache__/
+*.pyc
